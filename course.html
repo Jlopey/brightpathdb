@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Documentation - Introduction to database</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa; /* Background color */
+            color: #333; /* Default font color */
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh; /* Ensure footer stays at the bottom */
+        }
+        .navbar {
+            margin-bottom: 0;
+            background-color: purple;
+            border: 0;
+            font-size: 14px !important;
+            letter-spacing: 2.5px;
+            opacity: 0.9;
+        }
+.navbar li a:hover, .navbar .navbar-brand:hover {
+            transform: translateY(-2px); /* Jump effect on hover */}
+
+        .navbar li a, .navbar .navbar-brand {
+            color: White !important;
+        }
+        footer {
+            background-color: purple; /* Footer background color */
+            color: white; /* Default footer text color */
+            text-align: center;
+            padding: 30px;
+            margin-top: auto; /* Keep footer at the bottom */
+            font-size: 18px; /* Custom font size for footer text */
+        }
+        .content-wrapper {
+            display: flex; /* Flexbox layout */
+            align-items: flex-start; /* Align items at the top */
+            padding-top: 70px; /* Adjust padding */
+            flex-grow: 1; /* Allow content to grow */
+        }
+        .custom-image {
+              
+            margin-left: -50px; /* Reduced space between image and text */
+             margin-right: 50px; /* Reduced space between image and text */
+            max-width: 60%; /* Responsive width */
+            height: 450px; /* Maintain aspect ratio */
+        }
+        h1 {
+            font-size: 48px; /* Font size for heading */
+            color: Black; /* Heading color */
+        }
+        p {
+            font-size: 18px; /* Font size for paragraph */
+            color: black; /* Paragraph color */
+           font-family: 'stencil', serif; /* Custom font family for paragraph */
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar navbar-default navbar-fixed-top">
+    <div class="container-fluid">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>                        
+            </button>
+            <a class="navbar-brand" href="home.html">BRIGHTPATHDB</a>
+        </div>
+        <div class="collapse navbar-collapse" id="myNavbar">
+            <ul class="nav navbar-nav navbar-right">
+                <li><a href="home.html">HOME</a></li>
+                <li><a href="course.html">COURSE</a></li>
+                <li><a href="signup.php">PORTAL</a></li>
+                
+                <li><a href="ERD.html">ERD</a></li>
+                <li><a href="documentation.html">DOCUMENTATION</a></li>
+                <li><a href="dev_team.html">TEAM</a></li>   
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Content -->
+<div class="container content-wrapper">
+    <img src="foc.jpeg" alt="Description of Image" class="custom-image">
+    <div>
+        <h1>Course</h1>
+        <p>This course provides a rigorous introduction to the fundamental principles of database systems, focusing on data modeling, relational database theory, and query languages. Students will learn to design and implement relational databases using Entity-Relationship (ER) modeling, normalization, and Structured Query Language (SQL). The course also covers conceptual-to-physical database design, integrity constraints, transactions, and simple analytics on large datasets. Through lectures, hands-on SQL practice, and a structured semester-long project, students will gain practical and theoretical skills necessary for modern data-driven applications..</p>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer>
+    <f>&copy; 2025 All Rights Reserved</f>
+</footer>
+
+</body>
+</html>

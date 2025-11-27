@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Introduction to Database</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <style>
+        .container {
+            padding: 80px 120px;
+        }
+        .carousel-caption {
+            position: absolute;
+            left: 30%;
+            top: 60%;
+            transform: translate(-50%, -50%);
+            color: white;
+            text-shadow: 20px 20px 40px rgba(0, 0, 0, 0.7);
+            text-align: center;
+            font-family: Arial Black;
+        }
+        .carousel-inner img {
+            filter: grayscale(10%);
+            width: 100%;
+            margin: auto;
+        }
+        #googleMap {
+            width: 100%;
+            height: 400px;
+            filter: grayscale(100%);
+        }
+        .navbar {
+            margin-bottom: 0;
+            background-color: purple;
+            border: 0;
+            font-size: 14px !important;
+            letter-spacing: 2.5px;
+            opacity: 0.9;
+        }
+        .navbar li a:hover, .navbar .navbar-brand:hover {
+            transform: translateY(-2px);
+            transition: transform 0.2s;
+        }
+        .navbar li a, .navbar .navbar-brand {
+            color: White !important;
+        }
+        footer {
+            background-color: purple;
+            color: white;
+            padding: 42px;
+        }
+        footer a {
+            color: white;
+        }
+        footer a:hover {
+            color: green;
+            text-decoration: none;
+        }
+        .info-section {
+            background-color: white;
+            color: darkblue;
+            font-family: Arial;
+            padding: 20px;
+        }
+        .info-section img {
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .info-section img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+        }
+   
+        
+    </style>
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar navbar-default navbar-fixed-top">
+    <div class="container-fluid">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>                        
+            </button>
+            <a class="navbar-brand" href="home.html">BRIGHTPATHDB</a>
+        </div>
+        <div class="collapse navbar-collapse" id="myNavbar">
+            <ul class="nav navbar-nav navbar-right">
+                <li><a href="home.html">HOME</a></li>
+                <li><a href="course.html">COURSE</a></li>
+                <li><a href="signup.php">PORTAL</a></li>
+                
+                <li><a href="ERD.html">ERD</a></li>
+                <li><a href="documentation.html">DOCUMENTATION</a></li>
+                <li><a href="dev_team.html">TEAM</a></li>   
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Home Carousel -->
+<div id="myCarousel" class="carousel slide" data-ride="carousel">
+    <!-- Indicators -->
+    <ol class="carousel-indicators">
+        <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+        <li data-target="#myCarousel" data-slide-to="1"></li>
+        <li data-target="#myCarousel" data-slide-to="2"></li>
+    </ol>
+
+    <!-- Wrapper for slides -->
+    <div class="carousel-inner" role="listbox">
+        <div class="item active">
+            <img src="background.jpg" alt="Introduction to Database" width="1200" height="700">
+            <div class="carousel-caption">
+                <h3 style="font-size: 60px;">Introduction to Database</h3>
+                <p style="font-size: 30px;">Welcome to our web page for the Introduction to Database class (CMPS1171-1) at the University of Belize.</p>
+            </div>      
+        </div>
+        <div class="item">
+            <img src="background1.jpg" alt="Learning Environment" width="1200" height="700">
+            <div class="carousel-caption">
+                <h3 style="font-size: 50px;"></h3>
+                <p style="font-size: 25px;"></p>
+            </div>      
+        </div>
+        <div class="item">
+            <img src="showcase.jpg" alt="Student Showcase" width="1200" height="700">
+            <div class="carousel-caption">
+                <h3 style="font-size: 50px;"></h3>
+                <p style="font-size: 25px;"></p>
+            </div>      
+        </div>
+    </div>
+
+    <!-- Left and right controls -->
+    <a class="left carousel-control" href="#myCarousel" role="button" data-slide="prev">
+        <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
+        <span class="sr-only">Previous</span>
+    </a>
+    <a class="right carousel-control" href="#myCarousel" role="button" data-slide="next">
+        <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
+        <span class="sr-only">Next</span>
+    </a>
+</div>
+
+
+<!-- Footer -->
+<footer class="text-center">
+    <h3></h3>
+    <p>&copy; 2025 All Rights Reserved</p>
+</footer>
+
+<script>
+$(document).ready(function(){
+    // Initialize Tooltip
+    $('[data-toggle="tooltip"]').tooltip();
+});
+</script>
+
+</body>
+</html>
